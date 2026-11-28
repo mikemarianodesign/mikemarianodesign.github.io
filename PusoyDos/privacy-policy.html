@@ -25,12 +25,12 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="effective-date">Effective Date: October 22, 2026 (updated for achievements, analytics and cloud backup)</p>
+<p class="effective-date">Effective Date: November 28, 2026</p>
 
 <p>Finish Line Labs, LLC ("we", "us", or "our") operates the Pusoy Dos! mobile application (the "App"), available for Android and iOS. This Privacy Policy explains how the App handles your information.</p>
 
 <div class="summary">
-  <p><strong>In short:</strong> We run no servers of our own. Your progress stays on your device and is backed up to <em>your own</em> iCloud or Google Play Games account, which we cannot read; achievements are also shown in Game Center or Google Play Games if you use them. Online play connects you to your friends through Unity's game services using an anonymous ID, and the name you type is shown only to the players in your room. We collect <strong>anonymous gameplay analytics</strong> (how matches and the Journey go) to balance the game, and you can switch that off in Settings. There is no advertising and no advertising identifier.</p>
+  <p><strong>In short:</strong> We run no servers of our own. Your progress stays on your device and is backed up to <em>your own</em> iCloud or Google Play Games account, which we cannot read; achievements are also shown in Game Center or Google Play Games if you use them. Online play connects you to your friends through Unity's game services using an anonymous ID, and the name you type is shown only to the players in your room. We collect <strong>anonymous gameplay analytics</strong> (how matches and the Journey go) to balance the game, and crash reports, and you can switch both off in Settings. There is no advertising and no advertising identifier.</p>
 </div>
 
 <h2>Information the App Uses</h2>
@@ -71,13 +71,16 @@
   <li>Earning an achievement (which one), and opening How to Play</li>
 </ul>
 <p>No names, room codes, or anything you type are ever sent. Firebase itself collects standard technical information such as a randomly generated app instance identifier, device model, operating system version, and an approximate region derived from your IP address; it also records in-app purchases made through the store, without any payment details. This is described in <a href="https://firebase.google.com/support/privacy">Google's Firebase Privacy documentation</a>. The App does <strong>not</strong> collect or send an advertising identifier: the advertising permissions Firebase would normally add are removed from the app before it is built, and it does not use Apple's advertising identifier.</p>
-<p><strong>You can turn analytics off.</strong> Open Settings in the App and switch ANALYTICS to OFF. It is on by default; switching it off stops collection on that device immediately.</p>
+<h3>Crash Reports</h3>
+<p>The App uses <strong>Firebase Crashlytics</strong> so that crashes can be found and fixed. If the App crashes or hits an unexpected error, a report is sent with the error and where in the App's code it happened, along with technical details such as the device model, operating system version, app version, and a randomly generated installation identifier. Crash reports contain no names, room codes, or anything you type. They are described in <a href="https://firebase.google.com/support/privacy">Google's Firebase Privacy documentation</a>.</p>
+
+<p><strong>You can turn analytics and crash reports off.</strong> Open Settings in the App and switch ANALYTICS to OFF. It is on by default; switching it off stops both on that device immediately.</p>
 
 <h2>What the App Does Not Do</h2>
 <p>To be explicit, the App contains none of the following:</p>
 <ul>
   <li>No advertising, and no advertising identifier</li>
-  <li>No crash reporting, and no tracking across other companies' apps or websites</li>
+  <li>No tracking across other companies' apps or websites, and no crash reporting beyond the Crashlytics reports described above</li>
   <li>No third-party marketing, attribution, or social media SDKs</li>
   <li>No account creation or login, and no collection of your email address or phone number</li>
   <li>No access to location, camera, microphone, photos, or contacts</li>
