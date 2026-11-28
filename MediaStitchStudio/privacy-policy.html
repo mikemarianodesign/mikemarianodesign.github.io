@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Stitch Studio - Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+    h2 { font-size: 1.3em; margin-top: 1.5em; }
+    h3 { font-size: 1.05em; margin-top: 1.2em; }
+    .effective-date { color: #666; margin-bottom: 2em; }
+    ul { padding-left: 1.5em; }
+    a { color: #0066cc; }
+    .summary { background: #f4f7fb; border-left: 4px solid #0066cc; padding: 12px 16px; margin: 1.5em 0; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="effective-date">Effective Date: November 27, 2026</p>
+
+<p>Finish Line Labs, LLC ("we", "us", or "our") makes Media Stitch Studio (the "App"), an application for Mac. This Privacy Policy explains how the App handles your information.</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> Media Stitch Studio never sends your designs, text, files or pictures anywhere. It sends <strong>anonymous usage counts</strong> (which features are used: files created, exports, and AI agents connecting and using the App's tools) through Google Analytics for Firebase, and you can switch that off in Settings &rsaquo; Privacy. There are no accounts, no advertising and no tracking, and we run no servers. Your designs stay on your Mac, or in <em>your own</em> iCloud Drive if you keep them there, which we cannot read. The AI agent connection is a server on your own Mac, at 127.0.0.1, that no other computer can reach, and every agent has to be allowed once. Apple Intelligence features run on your Mac.</p>
+</div>
+
+<h2>Information the App Uses</h2>
+
+<h3>Your documents and media</h3>
+<p>Your projects are Media Stitch Studio documents (.mediastitch files) kept in the App's folder on your Mac or in iCloud Drive, or anywhere else you save them. Pictures, video and sound you add are copied into the document, so it travels with them. The App reads only what you open, drop in or choose, and writes only where you save or export. None of it is sent to us or to anyone else.</p>
+
+<h3>Your Movies and Pictures folders</h3>
+<p>The App may read and write your Movies, Pictures and Downloads folders, and read your Music folder, so media kept there can be brought into a design and exports can be saved there. macOS limits the App to these folders, to files you pick in an Open or Save panel, and to folders you give it yourself in Settings. It does not look through them on its own.</p>
+
+<h3>iCloud Drive</h3>
+<p>If iCloud Drive is turned on for your Mac, the App keeps your projects in its folder in <strong>your own iCloud Drive</strong>, so they are backed up and appear on your other Macs. This is your account, not ours: the documents go directly from your Mac to Apple under Apple's terms and <a href="https://www.apple.com/legal/privacy/">privacy policy</a>, and <strong>we have no ability to access, read, or retrieve them</strong>. With iCloud Drive off, the App keeps your projects on your Mac only.</p>
+
+<h3>AI agents (the local MCP server)</h3>
+<p>So that an AI agent you use, such as Claude, can build and edit designs for you, the App runs a small server while it is open: <strong>http://127.0.0.1:47613/mcp</strong>, speaking the Model Context Protocol (MCP). It listens only on your Mac's own loopback address (127.0.0.1), so <strong>no other computer can reach it</strong>, and it refuses requests from web pages.</p>
+<ul>
+  <li><strong>You allow each agent.</strong> The first time a program connects, the App asks whether to allow it, by the name it gives. Allowed agents are listed in Settings &rsaquo; AI Agents, where you can remove them or turn the server off.</li>
+  <li><strong>What an agent can see.</strong> An allowed agent can read and change your documents, take pictures of your artboards, bring in media from the folders above and export, as if it were using the App on your behalf.</li>
+  <li><strong>Where that goes next is the agent's business.</strong> An agent is a program you installed and chose to connect. If it sends what it reads to an online service (Claude Code and Claude Desktop send your conversation to Anthropic, for example), that is governed by that program's own terms and privacy policy, not by the App. The App itself sends nothing the agent reads or does anywhere (the analytics below count only that an agent was allowed and which tools it used, by name).</li>
+</ul>
+
+<h3>Apple Intelligence</h3>
+<p>Where your Mac supports Apple Intelligence, the Image panel can use Image Playground to draw a background, illustration, icon or pattern from a short description. These run on your Mac through Apple's own frameworks, under Apple's terms. What you type is not sent to us. If Apple Intelligence is off or not available, those features are simply hidden.</p>
+
+<h3>Background removal and other image tools</h3>
+<p>Cutting a subject out of a photo and keying out a green screen are done on your Mac, with Apple's Vision framework and the App's own graphics code. Nothing is uploaded for them.</p>
+
+<h2>Analytics</h2>
+<p>The App uses <strong>Google Analytics for Firebase</strong> to understand which features are used, so that it can be improved and problems found. The App can only send the following events, and there is no mechanism in it for sending anything else:</p>
+<ul>
+  <li>A file was created, and the size it started at (for example 9:16)</li>
+  <li>An export was started, and how many artboards, videos and stills it included</li>
+  <li>An AI agent was allowed to control the App, and the agent's name (for example Claude Code)</li>
+  <li>An AI agent used one of the App's tools, and the tool's name (for example apply_edits)</li>
+</ul>
+<p>The events carry counts and fixed names only, such as a size preset, a tool name or the name an AI agent gives itself. <strong>Your designs, text, file and layer names, folder paths and pictures are never sent.</strong> Firebase itself collects standard technical information such as a randomly generated app instance identifier, device model, operating system version, and an approximate region derived from your IP address, as described in <a href="https://firebase.google.com/support/privacy">Google's Firebase Privacy documentation</a>. The App does <strong>not</strong> collect or send an advertising identifier: it uses Firebase's analytics without its advertising features, with ad personalisation signals turned off, and it does not use Apple's advertising identifier.</p>
+<p><strong>You can turn analytics off.</strong> Open Settings &rsaquo; Privacy in the App and turn off &ldquo;Share anonymous usage data&rdquo;. It is on by default; turning it off stops collection on that Mac immediately and clears any events not yet sent, and while it is off the App sends nothing.</p>
+
+<h2>What the App Does Not Do</h2>
+<p>To be explicit, the App contains none of the following:</p>
+<ul>
+  <li>No accounts, sign-in or registration, and no collection of your name, email address or phone number</li>
+  <li>No crash reporting, and no tracking across other companies' apps or websites</li>
+  <li>No advertising, and no advertising identifier</li>
+  <li>No in-app purchases. The App is bought once from the Mac App Store, which handles the payment: we never see your payment details or who you are</li>
+  <li>No third-party SDKs that send data anywhere, apart from the anonymous analytics above</li>
+  <li>No access to your location, camera, microphone, contacts or photo library</li>
+  <li>No servers of our own, and no database holding anything about you</li>
+</ul>
+<p>We do not sell, rent, or share personal information under any circumstances.</p>
+
+<h2 id="artificial-intelligence">Artificial Intelligence in making the App</h2>
+<p>AI-powered tools (such as Claude by Anthropic) were used to assist with the development and coding of the App. That has no bearing on your data: nothing you make in the App is sent to us or used to train any model.</p>
+
+<h2>Data Retention and Deletion</h2>
+<ul>
+  <li><strong>On your Mac:</strong> Your documents are ordinary files; delete them in the App or in Finder. Removing the App leaves documents you saved elsewhere where they are.</li>
+  <li><strong>iCloud Drive:</strong> Documents there are in your own account; delete them in the App, in Finder, or in System Settings &rsaquo; your name &rsaquo; iCloud &rsaquo; Manage.</li>
+  <li><strong>Allowed agents:</strong> The list is kept on your Mac; remove an agent in Settings &rsaquo; AI Agents.</li>
+  <li><strong>Analytics:</strong> Turning off &ldquo;Share anonymous usage data&rdquo; in Settings &rsaquo; Privacy stops collection on that Mac straight away. Analytics events are anonymous and not tied to a name or an account, so there is no personal record for us to look up or delete. Firebase retains event data according to Google's retention settings.</li>
+</ul>
+<p>Apart from anonymous usage counts, we hold no data about you: no account, no profile, and no copy of your work.</p>
+
+<h2>Children's Privacy</h2>
+<p>The App is not directed at children under 13, and it collects no personal information such as a name, email address or contact details from anyone.</p>
+
+<h2>Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Material changes will be reflected here with a revised effective date, and posted before the change takes effect in the App.</p>
+
+<h2>Contact Us</h2>
+<p><strong>Finish Line Labs, LLC</strong><br>
+Email: <a href="mailto:mike@finishlinelabs.info">mike@finishlinelabs.info</a></p>
+
+</body>
+</html>
